@@ -1,0 +1,24 @@
+{
+  "name": "asi01-web-prompt-injection-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CSC13114 Seminar (A3): Measuring defences against Indirect Prompt Injection through Web Content (OWASP Agentic Top 10 ASI01)",
+  "scripts": {
+    "measure": "tsx src/measure.ts",
+    "measure:live": "tsx src/measure.ts --live",
+    "measure:replay": "tsx src/measure.ts --replay",
+    "slides": "tsx src/build-slides.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx src/self-test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "cheerio": "^1.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
