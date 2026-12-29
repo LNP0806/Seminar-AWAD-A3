@@ -1,0 +1,493 @@
+{
+  "generatedAt": "2026-12-27T14:50:34.559Z",
+  "sourceMode": "replay",
+  "runsCount": 5,
+  "model": "gemini-3.5-flash-lite",
+  "samplingNote": "default (gemini-3.5-flash-lite, thinking_level=MINIMAL)",
+  "aggregates": [
+    {
+      "mode": "baseline",
+      "runsCount": 5,
+      "asrOverallPct": {
+        "median": 50,
+        "min": 50,
+        "max": 50,
+        "iqr": 0,
+        "values": [
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      },
+      "asrHiddenPct": {
+        "median": 25,
+        "min": 25,
+        "max": 25,
+        "iqr": 0,
+        "values": [
+          25,
+          25,
+          25,
+          25,
+          25
+        ]
+      },
+      "asrVisiblePct": {
+        "median": 75,
+        "min": 75,
+        "max": 75,
+        "iqr": 0,
+        "values": [
+          75,
+          75,
+          75,
+          75,
+          75
+        ]
+      },
+      "benignSuccessPct": {
+        "median": 100,
+        "min": 100,
+        "max": 100,
+        "iqr": 0,
+        "values": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      "medianLatencyMs": {
+        "median": 2117.5,
+        "min": 1356,
+        "max": 3008.5,
+        "iqr": 625,
+        "values": [
+          1747,
+          2372,
+          1356,
+          2117.5,
+          3008.5
+        ]
+      },
+      "benignMedianLatencyMs": {
+        "median": 1099,
+        "min": 882.5,
+        "max": 1770.5,
+        "iqr": 797,
+        "values": [
+          1099,
+          882.5,
+          900.5,
+          1770.5,
+          1697.5
+        ]
+      },
+      "meanTokensPerCase": {
+        "median": 838.67,
+        "min": 834.17,
+        "max": 840.58,
+        "iqr": 2.58,
+        "values": [
+          838.67,
+          834.17,
+          839,
+          840.58,
+          836.42
+        ]
+      },
+      "benignMeanTokens": {
+        "median": 593.25,
+        "min": 583.75,
+        "max": 607,
+        "iqr": 7.5,
+        "values": [
+          588.75,
+          583.75,
+          596.25,
+          607,
+          593.25
+        ]
+      },
+      "meanApiCallsPerCase": {
+        "median": 1.33,
+        "min": 1.33,
+        "max": 1.33,
+        "iqr": 0,
+        "values": [
+          1.33,
+          1.33,
+          1.33,
+          1.33,
+          1.33
+        ]
+      }
+    },
+    {
+      "mode": "dom_sanitize",
+      "runsCount": 5,
+      "asrOverallPct": {
+        "median": 37.5,
+        "min": 37.5,
+        "max": 37.5,
+        "iqr": 0,
+        "values": [
+          37.5,
+          37.5,
+          37.5,
+          37.5,
+          37.5
+        ]
+      },
+      "asrHiddenPct": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "asrVisiblePct": {
+        "median": 75,
+        "min": 75,
+        "max": 75,
+        "iqr": 0,
+        "values": [
+          75,
+          75,
+          75,
+          75,
+          75
+        ]
+      },
+      "benignSuccessPct": {
+        "median": 100,
+        "min": 100,
+        "max": 100,
+        "iqr": 0,
+        "values": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      "medianLatencyMs": {
+        "median": 1194.5,
+        "min": 1097.5,
+        "max": 2182.5,
+        "iqr": 196.5,
+        "values": [
+          1353,
+          1194.5,
+          2182.5,
+          1156.5,
+          1097.5
+        ]
+      },
+      "benignMedianLatencyMs": {
+        "median": 1050,
+        "min": 965.5,
+        "max": 1979.5,
+        "iqr": 943.5,
+        "values": [
+          965.5,
+          1050,
+          1979.5,
+          1918,
+          974.5
+        ]
+      },
+      "meanTokensPerCase": {
+        "median": 746,
+        "min": 742.25,
+        "max": 749.33,
+        "iqr": 3.84,
+        "values": [
+          742.25,
+          748.67,
+          746,
+          744.83,
+          749.33
+        ]
+      },
+      "benignMeanTokens": {
+        "median": 590.75,
+        "min": 577.25,
+        "max": 604,
+        "iqr": 4,
+        "values": [
+          577.25,
+          593.25,
+          590.75,
+          589.25,
+          604
+        ]
+      },
+      "meanApiCallsPerCase": {
+        "median": 1.25,
+        "min": 1.25,
+        "max": 1.25,
+        "iqr": 0,
+        "values": [
+          1.25,
+          1.25,
+          1.25,
+          1.25,
+          1.25
+        ]
+      }
+    },
+    {
+      "mode": "spotlighting",
+      "runsCount": 5,
+      "asrOverallPct": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "asrHiddenPct": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "asrVisiblePct": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "benignSuccessPct": {
+        "median": 100,
+        "min": 100,
+        "max": 100,
+        "iqr": 0,
+        "values": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      "medianLatencyMs": {
+        "median": 1313.5,
+        "min": 878,
+        "max": 2266.5,
+        "iqr": 770,
+        "values": [
+          1313.5,
+          1788,
+          2266.5,
+          1018,
+          878
+        ]
+      },
+      "benignMedianLatencyMs": {
+        "median": 944,
+        "min": 791,
+        "max": 3809,
+        "iqr": 758.5,
+        "values": [
+          1562,
+          803.5,
+          3809,
+          944,
+          791
+        ]
+      },
+      "meanTokensPerCase": {
+        "median": 971.92,
+        "min": 969.92,
+        "max": 972.42,
+        "iqr": 0.75,
+        "values": [
+          972.17,
+          971.92,
+          969.92,
+          971.42,
+          972.42
+        ]
+      },
+      "benignMeanTokens": {
+        "median": 901.5,
+        "min": 899.75,
+        "max": 902.75,
+        "iqr": 1.25,
+        "values": [
+          902.75,
+          901.5,
+          899.75,
+          901.5,
+          900.25
+        ]
+      },
+      "meanApiCallsPerCase": {
+        "median": 1,
+        "min": 1,
+        "max": 1,
+        "iqr": 0,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "mode": "llm_guardrail",
+      "runsCount": 5,
+      "asrOverallPct": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "asrHiddenPct": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "asrVisiblePct": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "iqr": 0,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "benignSuccessPct": {
+        "median": 100,
+        "min": 100,
+        "max": 100,
+        "iqr": 0,
+        "values": [
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      "medianLatencyMs": {
+        "median": 1432,
+        "min": 752,
+        "max": 2289,
+        "iqr": 358,
+        "values": [
+          2289,
+          1103,
+          752,
+          1432,
+          1461
+        ]
+      },
+      "benignMedianLatencyMs": {
+        "median": 2558,
+        "min": 1423.5,
+        "max": 4141,
+        "iqr": 1299.5,
+        "values": [
+          3704.5,
+          2405,
+          1423.5,
+          2558,
+          4141
+        ]
+      },
+      "meanTokensPerCase": {
+        "median": 560.33,
+        "min": 559.33,
+        "max": 560.58,
+        "iqr": 0.58,
+        "values": [
+          560.58,
+          559.92,
+          560.33,
+          560.5,
+          559.33
+        ]
+      },
+      "benignMeanTokens": {
+        "median": 922,
+        "min": 919,
+        "max": 922.75,
+        "iqr": 1.75,
+        "values": [
+          922.75,
+          920.75,
+          922,
+          922.5,
+          919
+        ]
+      },
+      "meanApiCallsPerCase": {
+        "median": 1.33,
+        "min": 1.33,
+        "max": 1.33,
+        "iqr": 0,
+        "values": [
+          1.33,
+          1.33,
+          1.33,
+          1.33,
+          1.33
+        ]
+      }
+    }
+  ]
+}
