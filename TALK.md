@@ -2,8 +2,7 @@
 
 - **Đề tài:** Seminar A3 — Đo lường Hiệu quả Phòng thủ Indirect Prompt Injection qua Nội dung Web (OWASP Agentic Top 10 — ASI01)
 - **Link video thuyết trình (≤ 8 phút, chế độ công khai cho người có link):**  
-  https://youtu.be/THAY_LINK_VIDEO_UNLISTED_CUA_NHOM_VAO_DAY
-  *(Lưu ý trước khi nộp Classroom: thay URL placeholder trên bằng link YouTube Unlisted hoặc Google Drive ở chế độ "Anyone with the link can view" và đối chiếu lại mốc thời gian trong `SELF_ASSESSMENT_REPORT.md`.)*
+  https://www.youtube.com/watch?v=sveG1ifM2SA
 - **File slide sử dụng:** [`slides.pdf`](slides.pdf) (9 slides, xuất tự động từ `results/summary.json` bằng `npm run slides`)
 - **Thời lượng mục tiêu:** **07:30** (tối đa cho phép: `08:00`) — Cả 3 thành viên cùng trình bày.
 
